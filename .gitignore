@@ -1,0 +1,26 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+
+# Cloned third-party reference repositories (essential input excerpts copied into data/external/)
+mh370-atlas/
+MH370-wreckage-hunting/
+
+# Large raw downloaded datasets (>10 MiB) — see data/MANIFEST.md for URLs, sizes & SHA-256 checksums
+data/phase4/bathy_north_34_355.tif
+data/phase4/bathy_core_355_370.tif
+data/phase4/bathy_south_368_385.tif
+data/phase5/seis/*.geocsv
+data/phase5/mag/*_1sec.txt
+data/phase6/ccmp_wind_201403.csv
+
+# Temporary chart rendering scratch
+/tmp/

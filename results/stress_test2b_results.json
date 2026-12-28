@@ -1,0 +1,713 @@
+{
+  "m2_fuel": {
+    "-34.234": {
+      "nominal": {
+        "lat_tgt": -34.234,
+        "fl": 350,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 468.8,
+        "mach_mean": 0.7931,
+        "mach_max": 0.8027,
+        "fuel_0011_kg": 39.0,
+        "fuel_0019_kg": -690.0,
+        "t_flameout_utc": "00:11:54",
+        "t_flameout_min_rel_001730": -5.6,
+        "lat_at_0019": -33.973
+      },
+      "optimistic": {
+        "lat_tgt": -34.234,
+        "fl": 350,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 468.8,
+        "mach_mean": 0.7931,
+        "mach_max": 0.8027,
+        "fuel_0011_kg": 1014.0,
+        "fuel_0019_kg": 304.0,
+        "t_flameout_utc": "00:22:55",
+        "t_flameout_min_rel_001730": 5.4,
+        "lat_at_0019": -33.973
+      },
+      "pre_mode": "ugib_low"
+    },
+    "-34.5": {
+      "nominal": {
+        "lat_tgt": -34.5,
+        "fl": 350,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 472.3,
+        "mach_mean": 0.799,
+        "mach_max": 0.8088,
+        "fuel_0011_kg": -148.0,
+        "fuel_0019_kg": -884.0,
+        "t_flameout_utc": "00:09:51",
+        "t_flameout_min_rel_001730": -7.6,
+        "lat_at_0019": -34.237
+      },
+      "optimistic": {
+        "lat_tgt": -34.5,
+        "fl": 350,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 472.3,
+        "mach_mean": 0.799,
+        "mach_max": 0.8088,
+        "fuel_0011_kg": 832.0,
+        "fuel_0019_kg": 117.0,
+        "t_flameout_utc": "00:20:47",
+        "t_flameout_min_rel_001730": 3.3,
+        "lat_at_0019": -34.237
+      },
+      "pre_mode": "ugib_low"
+    },
+    "-35.5": {
+      "nominal": {
+        "lat_tgt": -35.5,
+        "fl": 390,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 485.5,
+        "mach_mean": 0.8412,
+        "mach_max": 0.8512,
+        "fuel_0011_kg": 840.0,
+        "fuel_0019_kg": 124.0,
+        "t_flameout_utc": "00:20:52",
+        "t_flameout_min_rel_001730": 3.4,
+        "lat_at_0019": -35.23
+      },
+      "optimistic": {
+        "lat_tgt": -35.5,
+        "fl": 390,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 485.5,
+        "mach_mean": 0.8412,
+        "mach_max": 0.8512,
+        "fuel_0011_kg": 1789.0,
+        "fuel_0019_kg": 1091.0,
+        "t_flameout_utc": "00:32:05",
+        "t_flameout_min_rel_001730": 14.6,
+        "lat_at_0019": -35.23
+      },
+      "pre_mode": "ugib_low"
+    },
+    "-36.5": {
+      "nominal": {
+        "lat_tgt": -36.5,
+        "fl": 390,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 499.4,
+        "mach_mean": 0.8661,
+        "mach_max": 0.8769,
+        "fuel_0011_kg": -89.0,
+        "fuel_0019_kg": -838.0,
+        "t_flameout_utc": "00:10:31",
+        "t_flameout_min_rel_001730": -7.0,
+        "lat_at_0019": -36.223
+      },
+      "optimistic": {
+        "lat_tgt": -36.5,
+        "fl": 390,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 499.4,
+        "mach_mean": 0.8661,
+        "mach_max": 0.8769,
+        "fuel_0011_kg": 889.0,
+        "fuel_0019_kg": 160.0,
+        "t_flameout_utc": "00:21:15",
+        "t_flameout_min_rel_001730": 3.8,
+        "lat_at_0019": -36.223
+      },
+      "pre_mode": "ugib_low"
+    },
+    "-37.0": {
+      "nominal": {
+        "lat_tgt": -37.0,
+        "fl": 390,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 477.8,
+        "mach_mean": 0.8294,
+        "mach_max": 0.8405,
+        "fuel_0011_kg": 1905.0,
+        "fuel_0019_kg": 1192.0,
+        "t_flameout_utc": "00:32:56",
+        "t_flameout_min_rel_001730": 15.4,
+        "lat_at_0019": -36.736
+      },
+      "optimistic": {
+        "lat_tgt": -37.0,
+        "fl": 390,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 477.8,
+        "mach_mean": 0.8294,
+        "mach_max": 0.8405,
+        "fuel_0011_kg": 2829.0,
+        "fuel_0019_kg": 2134.0,
+        "t_flameout_utc": "00:44:17",
+        "t_flameout_min_rel_001730": 26.8,
+        "lat_at_0019": -36.736
+      },
+      "pre_mode": "direct"
+    },
+    "-37.5": {
+      "nominal": {
+        "lat_tgt": -37.5,
+        "fl": 390,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 482.9,
+        "mach_mean": 0.839,
+        "mach_max": 0.8509,
+        "fuel_0011_kg": 1650.0,
+        "fuel_0019_kg": 928.0,
+        "t_flameout_utc": "00:29:49",
+        "t_flameout_min_rel_001730": 12.3,
+        "lat_at_0019": -37.234
+      },
+      "optimistic": {
+        "lat_tgt": -37.5,
+        "fl": 390,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 482.9,
+        "mach_mean": 0.839,
+        "mach_max": 0.8509,
+        "fuel_0011_kg": 2583.0,
+        "fuel_0019_kg": 1879.0,
+        "t_flameout_utc": "00:41:01",
+        "t_flameout_min_rel_001730": 23.5,
+        "lat_at_0019": -37.234
+      },
+      "pre_mode": "direct"
+    },
+    "-38.5": {
+      "nominal": {
+        "lat_tgt": -38.5,
+        "fl": 350,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 493.9,
+        "mach_mean": 0.8402,
+        "mach_max": 0.8501,
+        "fuel_0011_kg": -501.0,
+        "fuel_0019_kg": -1302.0,
+        "t_flameout_utc": "00:06:28",
+        "t_flameout_min_rel_001730": -11.0,
+        "lat_at_0019": -38.23
+      },
+      "optimistic": {
+        "lat_tgt": -38.5,
+        "fl": 350,
+        "speed_mode": "required_gs",
+        "gs_req_kts": 493.9,
+        "mach_mean": 0.8402,
+        "mach_max": 0.8501,
+        "fuel_0011_kg": 509.0,
+        "fuel_0019_kg": -269.0,
+        "t_flameout_utc": "00:16:42",
+        "t_flameout_min_rel_001730": -0.8,
+        "lat_at_0019": -38.23
+      },
+      "pre_mode": "direct"
+    }
+  },
+  "bins": {
+    "-28.0": {
+      "lat_bin": -28.0,
+      "best_direct": {
+        "chi2_fuel": 100.57,
+        "fe_utc": "00:52:35",
+        "mach": 0.6296,
+        "fl": 340,
+        "rem0019": 2735.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 39.59,
+        "fe_utc": "00:39:07",
+        "mach": 0.6655,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 1620.0,
+        "L_fuel": 0.0
+      }
+    },
+    "-28.5": {
+      "lat_bin": -28.5,
+      "best_direct": {
+        "chi2_fuel": 100.57,
+        "fe_utc": "00:52:37",
+        "mach": 0.6382,
+        "fl": 340,
+        "rem0019": 2737.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 39.59,
+        "fe_utc": "00:39:06",
+        "mach": 0.6742,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 1617.0,
+        "L_fuel": 0.0
+      }
+    },
+    "-29.0": {
+      "lat_bin": -29.0,
+      "best_direct": {
+        "chi2_fuel": 101.15,
+        "fe_utc": "00:52:39",
+        "mach": 0.647,
+        "fl": 340,
+        "rem0019": 2739.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 36.48,
+        "fe_utc": "00:38:11",
+        "mach": 0.6831,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 1541.0,
+        "L_fuel": 0.0
+      }
+    },
+    "-29.5": {
+      "lat_bin": -29.5,
+      "best_direct": {
+        "chi2_fuel": 101.15,
+        "fe_utc": "00:52:41",
+        "mach": 0.656,
+        "fl": 340,
+        "rem0019": 2742.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 31.28,
+        "fe_utc": "00:36:35",
+        "mach": 0.6922,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 1408.0,
+        "L_fuel": 0.0
+      }
+    },
+    "-30.0": {
+      "lat_bin": -30.0,
+      "best_direct": {
+        "chi2_fuel": 101.15,
+        "fe_utc": "00:52:43",
+        "mach": 0.665,
+        "fl": 340,
+        "rem0019": 2744.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 25.09,
+        "fe_utc": "00:34:32",
+        "mach": 0.7014,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 1241.0,
+        "L_fuel": 0.0
+      }
+    },
+    "-30.5": {
+      "lat_bin": -30.5,
+      "best_direct": {
+        "chi2_fuel": 101.15,
+        "fe_utc": "00:52:44",
+        "mach": 0.6743,
+        "fl": 340,
+        "rem0019": 2744.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 18.9,
+        "fe_utc": "00:32:05",
+        "mach": 0.7107,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 1049.0,
+        "L_fuel": 8e-05
+      }
+    },
+    "-31.0": {
+      "lat_bin": -31.0,
+      "best_direct": {
+        "chi2_fuel": 95.48,
+        "fe_utc": "00:51:44",
+        "mach": 0.6838,
+        "fl": 340,
+        "rem0019": 2661.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 13.06,
+        "fe_utc": "00:29:24",
+        "mach": 0.7203,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 834.0,
+        "L_fuel": 0.00146
+      }
+    },
+    "-31.5": {
+      "lat_bin": -31.5,
+      "best_direct": {
+        "chi2_fuel": 86.22,
+        "fe_utc": "00:50:02",
+        "mach": 0.6935,
+        "fl": 340,
+        "rem0019": 2521.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 8.11,
+        "fe_utc": "00:26:29",
+        "mach": 0.7301,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 597.0,
+        "L_fuel": 0.01732
+      }
+    },
+    "-32.0": {
+      "lat_bin": -32.0,
+      "best_direct": {
+        "chi2_fuel": 73.96,
+        "fe_utc": "00:47:36",
+        "mach": 0.7035,
+        "fl": 340,
+        "rem0019": 2334.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 4.34,
+        "fe_utc": "00:23:23",
+        "mach": 0.7401,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 337.0,
+        "L_fuel": 0.11408
+      }
+    },
+    "-32.5": {
+      "lat_bin": -32.5,
+      "best_direct": {
+        "chi2_fuel": 60.84,
+        "fe_utc": "00:44:47",
+        "mach": 0.7135,
+        "fl": 340,
+        "rem0019": 2123.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 2.1,
+        "fe_utc": "00:20:09",
+        "mach": 0.7501,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 59.0,
+        "L_fuel": 0.3508
+      }
+    },
+    "-33.0": {
+      "lat_bin": -33.0,
+      "best_direct": {
+        "chi2_fuel": 47.81,
+        "fe_utc": "00:41:44",
+        "mach": 0.7238,
+        "fl": 340,
+        "rem0019": 1891.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 1.55,
+        "fe_utc": "00:16:41",
+        "mach": 0.7605,
+        "fl": 340,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": -247.0,
+        "L_fuel": 0.46019
+      }
+    },
+    "-33.5": {
+      "lat_bin": -33.5,
+      "best_direct": {
+        "chi2_fuel": 35.66,
+        "fe_utc": "00:38:23",
+        "mach": 0.7344,
+        "fl": 340,
+        "rem0019": 1628.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 1.5,
+        "fe_utc": "00:17:18",
+        "mach": 0.777,
+        "fl": 350,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": -193.0,
+        "L_fuel": 0.4716
+      }
+    },
+    "-34.0": {
+      "lat_bin": -34.0,
+      "best_direct": {
+        "chi2_fuel": 24.43,
+        "fe_utc": "00:34:49",
+        "mach": 0.7452,
+        "fl": 340,
+        "rem0019": 1341.0,
+        "L_fuel": 0.0
+      },
+      "best_any": {
+        "chi2_fuel": 1.52,
+        "fe_utc": "00:17:59",
+        "mach": 0.794,
+        "fl": 360,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": -132.0,
+        "L_fuel": 0.46757
+      }
+    },
+    "-34.5": {
+      "lat_bin": -34.5,
+      "best_direct": {
+        "chi2_fuel": 14.88,
+        "fe_utc": "00:31:00",
+        "mach": 0.7563,
+        "fl": 340,
+        "rem0019": 1023.0,
+        "L_fuel": 0.00059
+      },
+      "best_any": {
+        "chi2_fuel": 1.58,
+        "fe_utc": "00:18:32",
+        "mach": 0.8118,
+        "fl": 370,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": -83.0,
+        "L_fuel": 0.45347
+      }
+    },
+    "-35.0": {
+      "lat_bin": -35.0,
+      "best_direct": {
+        "chi2_fuel": 7.37,
+        "fe_utc": "00:26:58",
+        "mach": 0.7677,
+        "fl": 340,
+        "rem0019": 676.0,
+        "L_fuel": 0.02513
+      },
+      "best_any": {
+        "chi2_fuel": 1.9,
+        "fe_utc": "00:19:41",
+        "mach": 0.827,
+        "fl": 380,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": 18.0,
+        "L_fuel": 0.38769
+      }
+    },
+    "-35.5": {
+      "lat_bin": -35.5,
+      "best_direct": {
+        "chi2_fuel": 2.29,
+        "fe_utc": "00:22:50",
+        "mach": 0.779,
+        "fl": 340,
+        "rem0019": 309.0,
+        "L_fuel": 0.31774
+      },
+      "best_any": {
+        "chi2_fuel": 1.68,
+        "fe_utc": "00:15:57",
+        "mach": 0.8387,
+        "fl": 380,
+        "pre": "ugib_low",
+        "packs_off": false,
+        "rem0019": -318.0,
+        "L_fuel": 0.43092
+      }
+    },
+    "-36.0": {
+      "lat_bin": -36.0,
+      "best_direct": {
+        "chi2_fuel": 0.43,
+        "fe_utc": "00:19:49",
+        "mach": 0.7872,
+        "fl": 340,
+        "rem0019": 32.0,
+        "L_fuel": 0.8058
+      },
+      "best_any": {
+        "chi2_fuel": 0.43,
+        "fe_utc": "00:19:49",
+        "mach": 0.7872,
+        "fl": 340,
+        "pre": "direct",
+        "packs_off": false,
+        "rem0019": 32.0,
+        "L_fuel": 0.8058
+      }
+    },
+    "-36.5": {
+      "lat_bin": -36.5,
+      "best_direct": {
+        "chi2_fuel": 0.07,
+        "fe_utc": "00:16:37",
+        "mach": 0.7958,
+        "fl": 340,
+        "rem0019": -270.0,
+        "L_fuel": 0.96748
+      },
+      "best_any": {
+        "chi2_fuel": 0.07,
+        "fe_utc": "00:16:37",
+        "mach": 0.7958,
+        "fl": 340,
+        "pre": "direct",
+        "packs_off": false,
+        "rem0019": -270.0,
+        "L_fuel": 0.96748
+      }
+    },
+    "-37.0": {
+      "lat_bin": -37.0,
+      "best_direct": {
+        "chi2_fuel": 0.0,
+        "fe_utc": "00:17:39",
+        "mach": 0.8107,
+        "fl": 350,
+        "rem0019": -172.0,
+        "L_fuel": 0.99837
+      },
+      "best_any": {
+        "chi2_fuel": 0.0,
+        "fe_utc": "00:17:39",
+        "mach": 0.8107,
+        "fl": 350,
+        "pre": "direct",
+        "packs_off": false,
+        "rem0019": -172.0,
+        "L_fuel": 0.99837
+      }
+    },
+    "-37.5": {
+      "lat_bin": -37.5,
+      "best_direct": {
+        "chi2_fuel": 0.14,
+        "fe_utc": "00:18:45",
+        "mach": 0.8263,
+        "fl": 360,
+        "rem0019": -69.0,
+        "L_fuel": 0.93335
+      },
+      "best_any": {
+        "chi2_fuel": 0.14,
+        "fe_utc": "00:18:45",
+        "mach": 0.8263,
+        "fl": 360,
+        "pre": "direct",
+        "packs_off": false,
+        "rem0019": -69.0,
+        "L_fuel": 0.93335
+      }
+    },
+    "-38.0": {
+      "lat_bin": -38.0,
+      "best_direct": {
+        "chi2_fuel": 0.07,
+        "fe_utc": "00:18:25",
+        "mach": 0.8428,
+        "fl": 370,
+        "rem0019": -100.0,
+        "L_fuel": 0.96748
+      },
+      "best_any": {
+        "chi2_fuel": 0.07,
+        "fe_utc": "00:18:25",
+        "mach": 0.8428,
+        "fl": 370,
+        "pre": "direct",
+        "packs_off": false,
+        "rem0019": -100.0,
+        "L_fuel": 0.96748
+      }
+    },
+    "-38.5": {
+      "lat_bin": -38.5,
+      "best_direct": {
+        "chi2_fuel": 0.0,
+        "fe_utc": "00:17:37",
+        "mach": 0.8569,
+        "fl": 380,
+        "rem0019": -176.0,
+        "L_fuel": 0.99959
+      },
+      "best_any": {
+        "chi2_fuel": 0.0,
+        "fe_utc": "00:17:37",
+        "mach": 0.8569,
+        "fl": 380,
+        "pre": "direct",
+        "packs_off": false,
+        "rem0019": -176.0,
+        "L_fuel": 0.99959
+      }
+    },
+    "-39.0": {
+      "lat_bin": -39.0,
+      "best_direct": {
+        "chi2_fuel": 1.5,
+        "fe_utc": "00:14:02",
+        "mach": 0.8575,
+        "fl": 360,
+        "rem0019": -536.0,
+        "L_fuel": 0.47237
+      },
+      "best_any": {
+        "chi2_fuel": 1.5,
+        "fe_utc": "00:14:02",
+        "mach": 0.8575,
+        "fl": 360,
+        "pre": "direct",
+        "packs_off": true,
+        "rem0019": -536.0,
+        "L_fuel": 0.47237
+      }
+    },
+    "-39.5": {
+      "lat_bin": -39.5,
+      "best_direct": {
+        "chi2_fuel": 12.77,
+        "fe_utc": "00:07:27",
+        "mach": 0.8693,
+        "fl": 360,
+        "rem0019": -1227.0,
+        "L_fuel": 0.00169
+      },
+      "best_any": {
+        "chi2_fuel": 12.77,
+        "fe_utc": "00:07:27",
+        "mach": 0.8693,
+        "fl": 360,
+        "pre": "direct",
+        "packs_off": true,
+        "rem0019": -1227.0,
+        "L_fuel": 0.00169
+      }
+    }
+  }
+}
