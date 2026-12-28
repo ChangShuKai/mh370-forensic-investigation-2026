@@ -6,10 +6,14 @@
 
 ---
 
-## 最終總結報告（推薦閱讀入口）
+## 最終總結報告（雙版本 PDF ＋ 原始完整版）
 
-- **完整總結報告（Markdown）**：[`reports/MH370_Final_Investigation_Report.md`](reports/MH370_Final_Investigation_Report.md)
-- **完整總結報告（PDF 存檔版，含全 13 張圖表）**：[`reports/MH370_Final_Investigation_Report.pdf`](reports/MH370_Final_Investigation_Report.pdf)
+- **大眾震撼視覺版（一般讀者首選｜11 頁，含深海藍封面、白話物理比喻與 16 張真實現場／衛星照）**：
+  - PDF：[`reports/MH370_Public_Visual_Edition.pdf`](reports/MH370_Public_Visual_Edition.pdf) ｜ Markdown：[`reports/MH370_Public_Visual_Edition.md`](reports/MH370_Public_Visual_Edition.md)
+- **工程鑑識完整版（Engineering Edition｜15 頁，完整保留公式推導、卡方/燃油/地形矩陣＋16 張實拍＋13 張圖表）**：
+  - PDF：[`reports/MH370_Engineering_Edition.pdf`](reports/MH370_Engineering_Edition.pdf) ｜ Markdown：[`reports/MH370_Engineering_Edition.md`](reports/MH370_Engineering_Edition.md)
+- **原始保留總結版（Original Preserved Edition｜13 頁）**：
+  - PDF：[`reports/MH370_Final_Investigation_Report.pdf`](reports/MH370_Final_Investigation_Report.pdf) ｜ Markdown：[`reports/MH370_Final_Investigation_Report.md`](reports/MH370_Final_Investigation_Report.md)
 
 ---
 
@@ -49,8 +53,8 @@
 .
 ├── README.md                  # 專案首頁索引與核心結論
 ├── .gitignore                 # 排除大於 10 MiB 之原始波形/測深網格與第三方克隆倉
-├── reports/                   # Phase 1–6 各階段獨立報告 + 最終整合報告 (.md / .pdf)
-├── figures/                   # 全系列 13 張分析圖表 (fig1 ~ fig13)
+├── reports/                   # Phase 1–6 各階段獨立報告 + 原始/工程版/大眾視覺版整合報告 (.md / .pdf)
+├── figures/                   # 全系列 13 張定量分析圖表 (fig1 ~ fig13) + photos/ (16 張真實現場與衛星攝影)
 ├── scripts/                   # 全 20 支分析/繪圖腳本 + PDF 編譯腳本 (render_report_pdf.py)
 ├── results/                   # 全 14 份計算結果 JSON 輸出
 └── data/
@@ -85,8 +89,8 @@ python3 scripts/stress_test3_sonar.py
 python3 scripts/phase6_forward_drift_and_synthesis.py
 python3 scripts/make_phase6_charts.py
 
-# 4. 從 Markdown 同步編譯最終 PDF 報告
-python3 scripts/render_report_pdf.py
+# 4. 從 Markdown 同步編譯最終雙版本 PDF（工程版 + 大眾視覺版 + 原始保留版）
+python3 scripts/render_report_pdf.py orig eng pub
 ```
 
 > **大型原始檔說明**：`data/phase4/bathy_*.tif`、`data/phase5/seis/*.geocsv`、`data/phase5/mag/*_1sec.txt` 與 `data/phase6/ccmp_wind_201403.csv` 因單檔或合計體積較大（共 `551.66 MB`）已於 `.gitignore` 排除，完整檔案大小、SHA-256 校驗碼與公開下載來源請見 [`data/MANIFEST.md`](data/MANIFEST.md)。
