@@ -64,7 +64,7 @@ def inline_format(text):
     return text
 
 
-def md_to_html(md_text, base_dir, pair_photos=True):
+def md_to_html(md_text, base_dir, pair_photos=True, lang="zh"):
     lines = md_text.splitlines()
     blocks = []
     i = 0
@@ -111,7 +111,12 @@ def md_to_html(md_text, base_dir, pair_photos=True):
             alert_title = ""
             if b_lines and re.match(r"^\[!(IMPORTANT|NOTE|TIP|WARNING|CAUTION)\]$", b_lines[0]):
                 alert_type = b_lines[0][2:-1].lower()
-                alert_title = {"important": "核心裁決", "note": "重點說明", "tip": "關鍵結論", "warning": "注意", "caution": "警示"}[alert_type]
+                titles_map = (
+                    {"important": "EXECUTIVE BRIEF", "note": "TECHNICAL NOTE", "tip": "OPERATIONAL TAKEAWAY", "warning": "WARNING", "caution": "CAUTION"}
+                    if lang == "en"
+                    else {"important": "核心裁決", "note": "重點說明", "tip": "關鍵結論", "warning": "注意", "caution": "警示"}
+                )
+                alert_title = titles_map[alert_type]
                 b_lines = b_lines[1:]
             inner_html = []
             in_ul = False
@@ -325,7 +330,7 @@ def build_public_hero(base_dir):
 """
 
 
-def render_pdf(md_name, pdf_name, title, public_theme=False):
+def render_pdf(md_name, pdf_name, title, public_theme=False, lang="zh"):
     md_path = REPORTS_DIR / md_name
     pdf_path = REPORTS_DIR / pdf_name
     tmp_html = Path(f"/tmp/{pdf_name.replace('.pdf', '.html')}")
@@ -337,10 +342,11 @@ def render_pdf(md_name, pdf_name, title, public_theme=False):
         md_text = re.sub(r"^#\s+[^\n]+\n+", "", md_text, count=1)
         hero_html = build_public_hero(REPORTS_DIR)
 
-    body = md_to_html(md_text, REPORTS_DIR, pair_photos=True)
+    body = md_to_html(md_text, REPORTS_DIR, pair_photos=True, lang=lang)
     css = COMMON_CSS + (PUBLIC_EXTRA_CSS if public_theme else "")
+    html_lang = "en" if lang == "en" else "zh-Hant"
     full_html = (
-        f"<!DOCTYPE html><html lang='zh-Hant'><head><meta charset='utf-8'>"
+        f"<!DOCTYPE html><html lang='{html_lang}'><head><meta charset='utf-8'>"
         f"<title>{html.escape(title)}</title><style>{css}</style></head>"
         f"<body>{hero_html}{body}</body></html>"
     )
@@ -367,6 +373,10 @@ def main():
         render_pdf("MH370_Engineering_Edition.md", "MH370_Engineering_Edition.pdf", "MH370 跨領域科學鑑識工程報告（Engineering Edition）", public_theme=False)
     if "pub" in targets:
         render_pdf("MH370_Public_Visual_Edition.md", "MH370_Public_Visual_Edition.pdf", "消失在南印度洋的波音 777：MH370 科學鑑識視覺特集", public_theme=True)
+    if "oi_en" in targets:
+        render_pdf("MH370_Ocean_Infinity_Southern_Search_Proposal_EN.md", "MH370_Ocean_Infinity_Southern_Search_Proposal_EN.pdf", "Target Reprioritization Proposal for Ocean Infinity: Pivoting South to 36.0S-36.5S", public_theme=False, lang="en")
+    if "oi_zh" in targets:
+        render_pdf("MH370_Ocean_Infinity_Southern_Search_Proposal_ZH.md", "MH370_Ocean_Infinity_Southern_Search_Proposal_ZH.pdf", "致 Ocean Infinity 搜尋目標重定優先序提案：南調 36.0S-36.5S 定量實證分析", public_theme=False, lang="zh")
 
 
 if __name__ == "__main__":

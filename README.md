@@ -14,6 +14,9 @@
   - PDF：[`reports/MH370_Engineering_Edition.pdf`](reports/MH370_Engineering_Edition.pdf) ｜ Markdown：[`reports/MH370_Engineering_Edition.md`](reports/MH370_Engineering_Edition.md)
 - **原始保留總結版（Original Preserved Edition｜13 頁）**：
   - PDF：[`reports/MH370_Final_Investigation_Report.pdf`](reports/MH370_Final_Investigation_Report.pdf) ｜ Markdown：[`reports/MH370_Final_Investigation_Report.md`](reports/MH370_Final_Investigation_Report.md)
+- **致 Ocean Infinity 南側搜尋重定優先序提案（雙語正式說帖：英文主本 10 頁 ＋ 繁體中文完整翻譯 9 頁）**：
+  - English PDF：[`reports/MH370_Ocean_Infinity_Southern_Search_Proposal_EN.pdf`](reports/MH370_Ocean_Infinity_Southern_Search_Proposal_EN.pdf) ｜ Markdown：[`reports/MH370_Ocean_Infinity_Southern_Search_Proposal_EN.md`](reports/MH370_Ocean_Infinity_Southern_Search_Proposal_EN.md)
+  - 中文翻譯 PDF：[`reports/MH370_Ocean_Infinity_Southern_Search_Proposal_ZH.pdf`](reports/MH370_Ocean_Infinity_Southern_Search_Proposal_ZH.pdf) ｜ Markdown：[`reports/MH370_Ocean_Infinity_Southern_Search_Proposal_ZH.md`](reports/MH370_Ocean_Infinity_Southern_Search_Proposal_ZH.md)
 
 ---
 
@@ -89,8 +92,8 @@ python3 scripts/stress_test3_sonar.py
 python3 scripts/phase6_forward_drift_and_synthesis.py
 python3 scripts/make_phase6_charts.py
 
-# 4. 從 Markdown 同步編譯最終雙版本 PDF（工程版 + 大眾視覺版 + 原始保留版）
-python3 scripts/render_report_pdf.py orig eng pub
+# 4. 從 Markdown 同步編譯全系列 PDF（原始/工程版/大眾視覺版 + Ocean Infinity 英文/中文提案）
+python3 scripts/render_report_pdf.py orig eng pub oi_en oi_zh
 ```
 
 > **大型原始檔說明**：`data/phase4/bathy_*.tif`、`data/phase5/seis/*.geocsv`、`data/phase5/mag/*_1sec.txt` 與 `data/phase6/ccmp_wind_201403.csv` 因單檔或合計體積較大（共 `551.66 MB`）已於 `.gitignore` 排除，完整檔案大小、SHA-256 校驗碼與公開下載來源請見 [`data/MANIFEST.md`](data/MANIFEST.md)。
